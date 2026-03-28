@@ -1,0 +1,256 @@
+/* ----------------------------------------------------
+   GLOBAL STYLES
+---------------------------------------------------- */
+ body {
+      background: radial-gradient(circle at 20% 30%, rgba(0,255,255,0.06), transparent 40%),
+                  radial-gradient(circle at 80% 70%, rgba(255,0,204,0.06), transparent 40%),
+                  #0a0a0f;
+      background-repeat: no-repeat;
+      background-attachment: fixed;
+    }
+
+    @keyframes gradientMove {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    .glass {
+      background: rgba(255, 255, 255, 0.08);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(255,255,255,0.2);
+    }
+
+    .neon-text {
+      color: #eaeaf0;
+      text-shadow: 0 0 4px rgba(0,255,255,0.4), 0 0 8px rgba(0,255,255,0.25);
+    }
+
+    .cta {
+      background: linear-gradient(135deg, #ff7a00, #ffb347);
+      color: white;
+      box-shadow: 0 0 6px rgba(255,122,0,0.5);
+    }
+    
+
+
+
+
+
+
+
+.container {
+    max-width: 480px;
+    margin-top: 2;
+    margin-right: 30%;
+    padding: 20px;
+    margin-left:30%;
+    background: #fff;
+    border-radius: 15px;
+    padding-bottom: 20px;
+    padding-right: 20;
+}
+
+h1, h2, h3 {
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+p {
+    line-height: 1.5;
+    font-size: 15px;
+}
+
+/* ----------------------------------------------------
+   TOGGLE BUTTONS
+---------------------------------------------------- */
+
+.toggle-wrapper {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.toggle-btn {
+    flex: 1;
+    padding: 12px;
+    border: 1px solid #ccc;
+    background: #eee;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.toggle-btn.active {
+    background: #0073ff;
+    color: #fff;
+    border-color: #0073ff;
+}
+
+/* ----------------------------------------------------
+   FORM ELEMENTS
+---------------------------------------------------- */
+
+label {
+    display: block;
+    margin-top: 12px;
+    font-weight: bold;
+}
+
+input, select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 6px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+input:focus, select:focus {
+    border-color: #0073ff;
+    outline: none;
+}
+
+/* ----------------------------------------------------
+   MULTI-STEP FORM
+---------------------------------------------------- */
+
+.multi-step-form .form-step {
+    display: none;
+}
+
+.multi-step-form .form-step.active {
+    display: block;
+}
+
+.next-step, .prev-step, .submit-btn {
+    width: 100%;
+    padding: 12px;
+    margin-top: 20px;
+    border: none;
+    background: #0073ff;
+    color: #fff;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+.prev-step {
+    background: #555;
+}
+
+.submit-btn {
+    background: #00a82d;
+}
+
+.submit-btn:hover {
+    background: #009326;
+}
+
+/* ----------------------------------------------------
+   CONSENT BOX
+---------------------------------------------------- */
+
+.consent-box {
+    margin-top: 20px;
+    font-size: 14px;
+    display: flex;
+    align-items: flex-start;
+}
+
+.consent-box input {
+    width: auto;
+    margin-right: 10px;
+}
+
+/* ----------------------------------------------------
+   AUDIO FORM
+---------------------------------------------------- */
+
+.audio-form .recording-controls {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.record-btn {
+    width: 100%;
+    padding: 14px;
+    font-size: 18px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-bottom: 10px;
+}
+
+.record-btn.start {
+    background: #ff3b30;
+    color: #fff;
+}
+
+.record-btn.stop {
+    background: #555;
+    color: #fff;
+}
+
+.record-btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.timer {
+    font-size: 22px;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+.status {
+    margin-top: 8px;
+    font-size: 14px;
+}
+
+/* ----------------------------------------------------
+   HR DIVIDER
+---------------------------------------------------- */
+
+hr {
+    margin: 25px 0;
+    border: none;
+    border-top: 1px solid #ddd;
+}
+
+/* ----------------------------------------------------
+   MOBILE OPTIMIZATION
+---------------------------------------------------- */
+
+@media (max-width: 480px) {
+    .container {
+        padding: 15px;
+    }
+
+    .toggle-btn {
+        font-size: 14px;
+        padding: 10px;
+    }
+
+    input, select {
+        padding: 9px;
+    }
+
+    .record-btn {
+        font-size: 16px;
+        padding: 12px;
+    }
+}
+
+
+
+
+.logo{
+    display: block;
+    margin: 0 auto;
+    width: 150px;}
+
+.site-footer{
+    text-align: center;
+    margin-top: 30px;
+    font-size: 14px;
+    color: #fff;
+}
